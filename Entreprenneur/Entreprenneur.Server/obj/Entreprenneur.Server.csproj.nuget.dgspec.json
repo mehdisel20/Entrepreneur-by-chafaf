@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "D:\\source\\repos\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj": {}
+    "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj": {}
   },
   "projects": {
-    "D:\\source\\repos\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj": {
+    "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\source\\repos\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj",
+        "projectUniqueName": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj",
         "projectName": "Entreprenneur.Server",
-        "projectPath": "D:\\source\\repos\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj",
-        "packagesPath": "C:\\Users\\acer\\.nuget\\packages\\",
-        "outputPath": "D:\\source\\repos\\Entreprenneur\\Entreprenneur.Server\\obj\\",
+        "projectPath": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj",
+        "packagesPath": "C:\\Users\\HHSS\\.nuget\\packages\\",
+        "outputPath": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\acer\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\HHSS\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [

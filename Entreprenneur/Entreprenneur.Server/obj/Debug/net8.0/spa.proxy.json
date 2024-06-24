@@ -3,7 +3,7 @@
 "ServerUrl": "https://localhost:4200",
 "RedirectUrl": "",
 "LaunchCommand": "npm start",
-"WorkingDirectory": "D:\\source\\repos\\Entreprenneur\\Entreprenneur.Server\\..\\entreprenneur.client",
+"WorkingDirectory": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\..\\entreprenneur.client",
 "MaxTimeoutInSeconds": "120",
 "KeepRunning": "false"
 }
