@@ -1,0 +1,15 @@
+﻿# Ignorer le répertoire .vs de Visual Studio
+.vs/
+# Ignore les fichiers binaires et les dossiers de build
+bin/
+obj/
+# Ignorer les fichiers de configuration utilisateur de Visual Studio
+.vs/
+*.user
+*.suo
+# Ignorer les fichiers de sauvegarde temporaires
+*.swp
+# Ignorer les fichiers de logs
+*.log
+# Ignorer les fichiers de configuration secrets
+secret.json

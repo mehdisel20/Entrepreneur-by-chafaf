@@ -3,6 +3,10 @@ import { environment } from '../../../environments/environment.prod';
 import { HttpClient } from '@angular/common/http';
 import { Inscription } from '../model/inscription';
 import { Observable, skip } from 'rxjs';
+import { Login } from '../model/login';
+import { Token } from '../model/token';
+import { ForgotPassword } from '../model/forgot-password';
+import { RestPassword } from '../model/rest-password';
 @Injectable({
   providedIn: 'root'
 })
@@ -24,61 +28,51 @@ export class AuthentificationService {
       {headers:{skip:'true'}}
     );
   }
-  
-}
-/**
-  registerAdmin(registerModel: RegisterModel): Observable<Response> {
+  registerEntrepreneur(Inscription:Inscription):Observable<Response>{
     return this.http.post<Response>(
-      this.baseUrl + 'authentification/administrateur/register',
-      registerModel,
-      {headers: {skip: 'true'}}
+      this.baseUrl+'authentification/entrepreneur/register',
+      Inscription,
+      {headers:{skip:'true'}}
     );
   }
-
-  confirmEmail(url: string): Observable<Response> {
-    return this.http.get<Response>(this.baseUrl + `authentification${url}`, {
-      headers: {skip: 'true'},
+  registerInvesstisseur(Inscription:Inscription):Observable<Response>{
+    return this.http.post<Response>(
+      this.baseUrl+'authentification/entrepreneur/register',
+      Inscription,
+      {headers:{skip:'true'}}
+    );
+  }
+  confirmEmail(url:string):Observable<Response>{
+    return this.http.get<Response>(this.baseUrl+`authentification${url}`,{
+      headers:{skip:'true'}
     });
   }
-
-  
-  
-    
-  login(loginModel: LoginModel): Observable<TokenModel> {
-    return this.http.post<TokenModel>(
-      this.baseUrl + 'authentification/login',
+  login(loginModel:Login):Observable<Token>{
+    return this.http.post<Token>(
+      this.baseUrl+'authentification/login',
       loginModel,
-      {headers: {skip: 'true'}}
+      {headers:{skip:'true'}}
     );
   }
-
-  
-  login2(loginModel2: LoginModel2): Observable<TokenModel> {
-    return this.http.post<TokenModel>(
-      this.baseUrl2 + 'Authenticate/login',
+  login2(loginModel2:Login):Observable<Token>{
+    return this.http.post<Token>(
+      this.baseUrl2+'Authentificate/login',
       loginModel2,
-      {headers: {skip: 'true'}}
+      {headers:{skip:'true'}}
     );
   }
-  
-  
-  
-  
-  
-
-  forgetPassword(forgetModel: ForgetPasswordModel): Observable<Response> {
+  forgotPassword(forgetModel:ForgotPassword):Observable<Response>{
     return this.http.post<Response>(
-      this.baseUrl + 'authentification/forget-password',
+      this.baseUrl+'authentification/forget-password',
       forgetModel,
-      {headers: {skip: 'true'}}
+      {headers:{skip:'true'}}
     );
   }
-
-  resetPassword(resetModel: ResetPasswordModel): Observable<Response> {
+  resertPassword(resetModel:RestPassword):Observable<Response>{
     return this.http.post<Response>(
-      this.baseUrl + 'authentification/reset-password',
+      this.baseUrl+'authentification/reset-password',
       resetModel,
-      {headers: {skip: 'true'}}
+      {headers:{skip:'true'}}
     );
   }
- */
+}
