@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\source\\repos\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj": {}
+    "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj": {}
   },
   "projects": {
-    "D:\\source\\repos\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj": {
+    "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\source\\repos\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj",
+        "projectUniqueName": "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj",
         "projectName": "Entreprenneur.Server",
-        "projectPath": "D:\\source\\repos\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj",
+        "projectPath": "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj",
         "packagesPath": "C:\\Users\\acer\\.nuget\\packages\\",
-        "outputPath": "D:\\source\\repos\\Entreprenneur\\Entreprenneur.Server\\obj\\",
+        "outputPath": "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\acer\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -49,6 +49,38 @@
             "Microsoft.AspNetCore.SpaProxy": {
               "target": "Package",
               "version": "[8.*-*, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "MySql.Data": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Pomelo.EntityFrameworkCore.MySql": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Pomelo.EntityFrameworkCore.MySql.Design": {
+              "target": "Package",
+              "version": "[1.1.0, )"
             },
             "Swashbuckle.AspNetCore": {
               "target": "Package",

@@ -1,7 +1,40 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\source\\repos\\Entreprenneur\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\users\\acer\\desktop\\entrepreneur\\entreprenneur\\entreprenneur.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\users\\acer\\desktop\\entrepreneur\\entreprenneur\\entreprenneur.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\Migrations\\20240624105535_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Entreprenneur.Server\\Migrations\\20240624105535_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\Migrations\\20240624105417_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Entreprenneur.Server\\Migrations\\20240624105417_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\users\\acer\\desktop\\entrepreneur\\entreprenneur\\entreprenneur.server\\entreprenneur.server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\entreprenneur.server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\users\\acer\\desktop\\entrepreneur\\entreprenneur\\entreprenneur.server\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\users\\acer\\desktop\\entrepreneur\\entreprenneur\\entreprenneur.server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\users\\acer\\desktop\\entrepreneur\\entreprenneur\\entreprenneur.server\\models\\user2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\models\\user2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,11 +42,111 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20240624105535_first.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\Migrations\\20240624105535_first.cs",
+              "RelativeDocumentMoniker": "Entreprenneur.Server\\Migrations\\20240624105535_first.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\Migrations\\20240624105535_first.cs",
+              "RelativeToolTip": "Entreprenneur.Server\\Migrations\\20240624105535_first.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-24T10:55:36.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20240624105417_first.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\Migrations\\20240624105417_first.cs",
+              "RelativeDocumentMoniker": "Entreprenneur.Server\\Migrations\\20240624105417_first.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\Migrations\\20240624105417_first.cs",
+              "RelativeToolTip": "Entreprenneur.Server\\Migrations\\20240624105417_first.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-24T10:54:20.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\Program.cs",
+              "RelativeDocumentMoniker": "Entreprenneur.Server\\Program.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\Program.cs",
+              "RelativeToolTip": "Entreprenneur.Server\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-24T09:54:52.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\appsettings.json",
+              "RelativeDocumentMoniker": "Entreprenneur.Server\\appsettings.json",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\appsettings.json",
+              "RelativeToolTip": "Entreprenneur.Server\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-06-24T09:38:06.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Entreprenneur.Server",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj",
+              "RelativeDocumentMoniker": "Entreprenneur.Server\\Entreprenneur.Server.csproj",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj",
+              "RelativeToolTip": "Entreprenneur.Server\\Entreprenneur.Server.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-06-24T10:48:52.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Entreprenneur.Server\\Models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Entreprenneur.Server\\Models\\ApplicationDbContext.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAA0wAAAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-24T09:36:11.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Entreprenneur.Server\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\Models\\User.cs",
+              "RelativeToolTip": "Entreprenneur.Server\\Models\\User.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAA3wAAAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-24T09:35:38.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User2.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\Models\\User2.cs",
+              "RelativeDocumentMoniker": "Entreprenneur.Server\\Models\\User2.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\Entrepreneur\\Entreprenneur\\Entreprenneur.Server\\Models\\User2.cs",
+              "RelativeToolTip": "Entreprenneur.Server\\Models\\User2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-24T09:35:12.784Z",
+              "EditorCaption": ""
             }
           ]
         }

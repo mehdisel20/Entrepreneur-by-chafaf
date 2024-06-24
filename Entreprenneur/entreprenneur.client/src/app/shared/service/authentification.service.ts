@@ -1,35 +1,32 @@
 import { Injectable } from '@angular/core';
 import { environment } from '../../../environments/environment.prod';
+import { HttpClient } from '@angular/common/http';
+import { Inscription } from '../model/inscription';
+import { Observable, skip } from 'rxjs';
 @Injectable({
   providedIn: 'root'
 })
 export class AuthentificationService {
   readonly baseUrl=environment.apiUrl;
-  readonly baseUrl2="";
-  constructor() { }
+  readonly baseUrl2="https://localhost:7069/";
+  constructor(private http:HttpClient) { }
+  register(registerModel:Inscription):Observable<Response>{
+    return this.http.post<Response>(
+      this.baseUrl+'authentification/register',
+      registerModel,
+      {headers:{skip:'true'}}
+    );
+  }
+  registernovalidation(registerModel:Inscription):Observable<Response>{
+    return this.http.post<Response>(
+      this.baseUrl+'authentification/registernovalidation',
+      registerModel,
+      {headers:{skip:'true'}}
+    );
+  }
+  
 }
 /**
- * readonly baseUrl = environment.apiUrl;
-  readonly baseUrl2 = "http://localhost:45855/"; 
-
-  constructor(private http: HttpClient) {
-  }
-
-  register(registerModel: RegisterModel): Observable<Response> {
-    return this.http.post<Response>(
-      this.baseUrl + 'authentification/register',
-      registerModel,
-      {headers: {skip: 'true'}}
-    );
-  }
-  registernovalidation(registerModel: RegisterModel): Observable<Response> {
-    return this.http.post<Response>(
-      this.baseUrl + 'authentification/registernovalidation',
-      registerModel,
-      { headers: { skip: 'true' } }
-    );
-  }
-
   registerAdmin(registerModel: RegisterModel): Observable<Response> {
     return this.http.post<Response>(
       this.baseUrl + 'authentification/administrateur/register',
