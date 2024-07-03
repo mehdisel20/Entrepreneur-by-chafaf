@@ -1,42 +1,120 @@
-# See http://help.github.com/ignore-files/ for more about ignoring files.
+# Compiled source files
+*.class
+*.dll
+*.exe
+*.o
+*.so
 
-# Compiled output
-/dist
-/tmp
-/out-tsc
-/bazel-out
+# Packages
+*.jar
+*.war
+*.ear
+*.tar.gz
+*.zip
+*.nuget
+*.nupkg
 
-# Node
-/node_modules
-npm-debug.log
-yarn-error.log
+# Logs
+*.log
 
-# IDEs and editors
+# Build directories
+/bin/
+/obj/
+/out/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Angular specific
+node_modules/
+dist/
+tmp/
+temp/
+
+# Environment variables
+.env
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# TypeScript v1 declaration files
+typings/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Vuepress build output
+.vuepress/dist
+
+# Serverless directories
+.serverless/
+
+# FuseBox cache
+.fusebox/
+
+# IDE specific files
 .idea/
-.project
-.classpath
-.c9/
-*.launch
-.settings/
-*.sublime-workspace
+.vscode/
+*.swp
+*.swo
 
-# Visual Studio Code
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
-.history/*
+# macOS specific files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows specific files
+Thumbs.db
+ehthumbs.db
+
+# Directories for general purpose storage
+.storage/
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# Comment log files, commit message templates
+*.log
+*.patch
+*.diff
+*.commit
 
 # Miscellaneous
-/.angular/cache
-.sass-cache/
-/connect.lock
-/coverage
-/libpeerconnection.log
-testem.log
-/typings
+*~
 
-# System files
-.DS_Store
-Thumbs.db
+# Lock files
+package-lock.json
+yarn.lock
