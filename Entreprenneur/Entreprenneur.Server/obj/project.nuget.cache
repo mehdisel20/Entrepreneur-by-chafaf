@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "a+5YUaU8dis=",
+  "dgSpecHash": "cAJ7ozlDFeg=",
   "success": true,
-  "projectFilePath": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj",
+  "projectFilePath": "C:\\seomaniak\\ChafafEntrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\HHSS\\.nuget\\packages\\azure.core\\1.25.0\\azure.core.1.25.0.nupkg.sha512",
     "C:\\Users\\HHSS\\.nuget\\packages\\azure.identity\\1.7.0\\azure.identity.1.7.0.nupkg.sha512",

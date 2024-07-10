@@ -9072,11 +9072,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj",
+      "projectUniqueName": "C:\\seomaniak\\ChafafEntrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj",
       "projectName": "Entreprenneur.Server",
-      "projectPath": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj",
+      "projectPath": "C:\\seomaniak\\ChafafEntrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Entreprenneur.Server.csproj",
       "packagesPath": "C:\\Users\\HHSS\\.nuget\\packages\\",
-      "outputPath": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\obj\\",
+      "outputPath": "C:\\seomaniak\\ChafafEntrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\HHSS\\AppData\\Roaming\\NuGet\\NuGet.Config",

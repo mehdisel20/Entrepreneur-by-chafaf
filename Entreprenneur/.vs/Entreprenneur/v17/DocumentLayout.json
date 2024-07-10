@@ -1,54 +1,30 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\",
+  "WorkspaceRootPath": "C:\\seomaniak\\ChafafEntrepreneur\\entrepreneur_chafaf\\Entreprenneur\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\seomaniak\\entrepreneur\\entrepreneur_chafaf\\entreprenneur\\entreprenneur.server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\seomaniak\\entrepreneur\\entrepreneur_chafaf\\entreprenneur\\entreprenneur.server\\models\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\models\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\seomaniak\\entrepreneur\\entrepreneur_chafaf\\entreprenneur\\entreprenneur.server\\models\\projet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\models\\projet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\seomaniak\\entrepreneur\\entrepreneur_chafaf\\entreprenneur\\entreprenneur.server\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\seomaniak\\entrepreneur\\entrepreneur_chafaf\\entreprenneur\\entreprenneur.server\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\seomaniak\\entrepreneur\\entrepreneur_chafaf\\entreprenneur\\entreprenneur.server\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\seomaniak\\entrepreneur\\entrepreneur_chafaf\\entreprenneur\\entreprenneur.server\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\seomaniak\\entrepreneur\\entrepreneur_chafaf\\entreprenneur\\entreprenneur.server\\models\\investissement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\models\\investissement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\seomaniak\\entrepreneur\\entrepreneur_chafaf\\entreprenneur\\entreprenneur.server\\models\\inscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\seomaniak\\chafafentrepreneur\\entrepreneur_chafaf\\entreprenneur\\entreprenneur.server\\models\\inscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\models\\inscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\seomaniak\\entrepreneur\\entrepreneur_chafaf\\entreprenneur\\entreprenneur.server\\models\\ifichier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\models\\ifichier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\seomaniak\\entrepreneur\\entrepreneur_chafaf\\entreprenneur\\entreprenneur.server\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\seomaniak\\entrepreneur\\entrepreneur_chafaf\\entreprenneur\\entreprenneur.server\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\seomaniak\\chafafentrepreneur\\entrepreneur_chafaf\\entreprenneur\\entreprenneur.server\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\seomaniak\\chafafentrepreneur\\entrepreneur_chafaf\\entreprenneur\\entreprenneur.server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\seomaniak\\chafafentrepreneur\\entrepreneur_chafaf\\entreprenneur\\entreprenneur.server\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\seomaniak\\chafafentrepreneur\\entrepreneur_chafaf\\entreprenneur\\entreprenneur.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|c:\\seomaniak\\chafafentrepreneur\\entrepreneur_chafaf\\entreprenneur\\entreprenneur.server\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0D9052-C334-4896-A877-8A59C00463B2}|Entreprenneur.Server\\Entreprenneur.Server.csproj|solutionrelative:entreprenneur.server\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -58,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 9,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -66,148 +42,80 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Status.cs",
-              "DocumentMoniker": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\Status.cs",
-              "RelativeDocumentMoniker": "Entreprenneur.Server\\Models\\Status.cs",
-              "ToolTip": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\Status.cs",
-              "RelativeToolTip": "Entreprenneur.Server\\Models\\Status.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-07-03T15:24:34.683Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Notification.cs",
-              "DocumentMoniker": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\Notification.cs",
-              "RelativeDocumentMoniker": "Entreprenneur.Server\\Models\\Notification.cs",
-              "ToolTip": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\Notification.cs",
-              "RelativeToolTip": "Entreprenneur.Server\\Models\\Notification.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-07-03T15:24:19.573Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Note.cs",
-              "DocumentMoniker": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\Note.cs",
-              "RelativeDocumentMoniker": "Entreprenneur.Server\\Models\\Note.cs",
-              "ToolTip": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\Note.cs",
-              "RelativeToolTip": "Entreprenneur.Server\\Models\\Note.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-07-03T15:24:14.34Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Message.cs",
-              "DocumentMoniker": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\Message.cs",
-              "RelativeDocumentMoniker": "Entreprenneur.Server\\Models\\Message.cs",
-              "ToolTip": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\Message.cs",
-              "RelativeToolTip": "Entreprenneur.Server\\Models\\Message.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-07-03T15:24:00.969Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Login.cs",
-              "DocumentMoniker": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\Login.cs",
-              "RelativeDocumentMoniker": "Entreprenneur.Server\\Models\\Login.cs",
-              "ToolTip": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\Login.cs",
-              "RelativeToolTip": "Entreprenneur.Server\\Models\\Login.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-07-03T15:23:56.98Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Investissement.cs",
-              "DocumentMoniker": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\Investissement.cs",
-              "RelativeDocumentMoniker": "Entreprenneur.Server\\Models\\Investissement.cs",
-              "ToolTip": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\Investissement.cs",
-              "RelativeToolTip": "Entreprenneur.Server\\Models\\Investissement.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-07-03T15:23:49.731Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Inscription.cs",
-              "DocumentMoniker": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\Inscription.cs",
-              "RelativeDocumentMoniker": "Entreprenneur.Server\\Models\\Inscription.cs",
-              "ToolTip": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\Inscription.cs",
-              "RelativeToolTip": "Entreprenneur.Server\\Models\\Inscription.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-07-03T15:23:39.802Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Projet.cs",
-              "DocumentMoniker": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\Projet.cs",
-              "RelativeDocumentMoniker": "Entreprenneur.Server\\Models\\Projet.cs",
-              "ToolTip": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\Projet.cs",
-              "RelativeToolTip": "Entreprenneur.Server\\Models\\Projet.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-07-03T15:23:21.737Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "User.cs",
-              "DocumentMoniker": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\User.cs",
-              "RelativeDocumentMoniker": "Entreprenneur.Server\\Models\\User.cs",
-              "ToolTip": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\User.cs",
-              "RelativeToolTip": "Entreprenneur.Server\\Models\\User.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAApAAAA",
+              "Title": "Inscription.cs",
+              "DocumentMoniker": "C:\\seomaniak\\ChafafEntrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\Inscription.cs",
+              "RelativeDocumentMoniker": "Entreprenneur.Server\\Models\\Inscription.cs",
+              "ToolTip": "C:\\seomaniak\\ChafafEntrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\Inscription.cs",
+              "RelativeToolTip": "Entreprenneur.Server\\Models\\Inscription.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-07-01T09:16:46.626Z",
+              "WhenOpened": "2024-07-10T11:57:30.51Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "IFichier.cs",
-              "DocumentMoniker": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\IFichier.cs",
-              "RelativeDocumentMoniker": "Entreprenneur.Server\\Models\\IFichier.cs",
-              "ToolTip": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\IFichier.cs",
-              "RelativeToolTip": "Entreprenneur.Server\\Models\\IFichier.cs",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\seomaniak\\ChafafEntrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Program.cs",
+              "RelativeDocumentMoniker": "Entreprenneur.Server\\Program.cs",
+              "ToolTip": "C:\\seomaniak\\ChafafEntrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Program.cs",
+              "RelativeToolTip": "Entreprenneur.Server\\Program.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAB8AAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-09T12:03:12.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\seomaniak\\ChafafEntrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Entreprenneur.Server\\Models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\seomaniak\\ChafafEntrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Entreprenneur.Server\\Models\\ApplicationDbContext.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAQwB4AAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-09T10:55:20.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\seomaniak\\ChafafEntrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Entreprenneur.Server\\Repositories\\IUserRepository.cs",
+              "ToolTip": "C:\\seomaniak\\ChafafEntrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "Entreprenneur.Server\\Repositories\\IUserRepository.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-07-03T15:23:37.24Z"
+              "WhenOpened": "2024-07-09T09:31:33.845Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "Entreprenneur.Server\\Models\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\ApplicationDbContext.cs",
-              "RelativeToolTip": "Entreprenneur.Server\\Models\\ApplicationDbContext.cs",
-              "ViewState": "AQIAAC8AAAAAAAAAAAAgwDwAAAATAAAA",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\seomaniak\\ChafafEntrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Entreprenneur.Server\\Models\\User.cs",
+              "ToolTip": "C:\\seomaniak\\ChafafEntrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Models\\User.cs",
+              "RelativeToolTip": "Entreprenneur.Server\\Models\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAKAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-07-01T09:23:54.763Z"
+              "WhenOpened": "2024-07-09T09:25:26.806Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 1,
               "Title": "UserRepository.cs",
-              "DocumentMoniker": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Repositories\\UserRepository.cs",
+              "DocumentMoniker": "C:\\seomaniak\\ChafafEntrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Repositories\\UserRepository.cs",
               "RelativeDocumentMoniker": "Entreprenneur.Server\\Repositories\\UserRepository.cs",
-              "ToolTip": "C:\\seomaniak\\Entrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\seomaniak\\ChafafEntrepreneur\\entrepreneur_chafaf\\Entreprenneur\\Entreprenneur.Server\\Repositories\\UserRepository.cs",
               "RelativeToolTip": "Entreprenneur.Server\\Repositories\\UserRepository.cs",
-              "ViewState": "AQIAAAoAAAAAAAAAAAAAABoAAAAsAAAA",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAwBoAAAAsAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-06-26T16:10:10.483Z"
+              "WhenOpened": "2024-06-26T16:10:10.483Z",
+              "EditorCaption": ""
             }
           ]
         }
